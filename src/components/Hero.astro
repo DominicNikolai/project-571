@@ -20,20 +20,17 @@
   import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
   import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
   import { ShaderPass } from 'three/examples/jsm/postprocessing/ShaderPass.js';
-
   import { GUI } from 'dat.gui';
   import gsap from 'gsap';
   import { baseUrl } from '@/utils/functions';
   import { ScrollTrigger } from 'gsap/ScrollTrigger';
   gsap.registerPlugin(ScrollTrigger);
-
   let scene, camera, renderer, controls;
   let composer, customPass;
   let outerTorus, middleTorus, innerTorus, mouseSphere;
   let cubeRenderTarget, cubeCamera;
   let backgroundTexture;
   let mouse = new THREE.Vector2();
-  let raycaster = new THREE.Raycaster();
   let shards = [];
 
   const PARAMS = {
